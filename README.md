@@ -16,7 +16,7 @@ The workflow moves to the next provider only when the previous method fails to r
 
 ## Workflow Architecture
 
-<!-- Insert workflow diagram here -->
+![Lead Enrichment Workflow](lead-enrichment-workflow.png)
 
 ## Input
 
