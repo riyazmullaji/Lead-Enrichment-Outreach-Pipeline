@@ -2,7 +2,7 @@
 
 **A Clay-based GTM automation workflow for decision-maker identification, email enrichment, verification, and outbound campaign management.**
 
-**Tech Stack:** Clay · OpenAI · LeadMagic · Apollo · Claygent · Smartlead
+**Tech Stack:** Clay · OpenAI · LeadMagic · Apollo · Claygent · Smartlead · Prospeo · Zenrows
 
 [View Clay Workflow Template](https://app.clay.com/shared-workbook/share_0to85wlxVkbDPseXaKs)
 
